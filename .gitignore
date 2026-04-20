@@ -1,0 +1,40 @@
+# 你的项目核心大文件夹（必须）
+tomato_dl_merge_portable_bundle/
+
+# Python 相关忽略
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.env
+.venv
+env/
+ENV/
+
+# Windows 系统文件
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+*.log
+*.tmp
+
+# 可执行文件 / 二进制文件（不上传）
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# 前端 / 运行时
+node_modules/
+dist/
+build/
+*.bat
